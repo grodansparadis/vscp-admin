@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](http://choosealicense.com/licenses/mit/)
+
 # vscp-admin
 
 A browser-based administration interface for a VSCP server.
@@ -48,8 +50,8 @@ See [README_CHANGES.md](README_CHANGES.md).
 
 ## Licence
 
-See [LICENSE](LICENSE) and [COPYRIGHT](COPYRIGHT). Libraries under `js/` and
-`lib/` keep their own licences.
+MIT. See [LICENSE](LICENSE). Libraries under `js/` and `lib/` keep their own
+licences.
 
 ---
 Copyright © 2000-2026 Åke Hedman, Grodans Paradis AB
